@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalApp</string>
+    <string name="title">Assistente culinario</string>
+    <string name="breakfast">Colazione</string>
+    <string name="lunch">Pranzo</string>
+    <string name="dinner">Cena</string>
+    <string name="ru_lan">Russo</string>
+    <string name="it_lan">Italiano</string>
+    <string name="kor_lan">Coreano</string>
+
+    <string name="draniki">Draniki</string>
+    <string name="recept_d">1) Grattugiare le patate. 2) Aggiungere l\'uovo, la cipolla, il sale. 3) Mescolare. 4) Scaldare la padella, versare l\'olio. 5) Friggere per 3-5 minuti su ciascun lato.</string>
+
+    <string name="fetuchini">Fettuccine di pollo e funghi</string>
+    <string name="recept_fe">1) Friggere cipolle, funghi. 2) Versare la panna, cuocere. 3) Far bollire le fettuccine al dente. 4) Aggiungere la pasta alla salsa. 5) Mescolare.</string>
+
+    <string name="pelmeni">Pelmeni</string>
+    <string name="recept_pel">1) Impastare la pasta - farina, sale, acqua. Lascia riposare. 2) Torcere la carne-manzo, maiale, cipolla. 3) Modellare gli gnocchi. 4) Bollire in acqua bollente. 5) Aggiungere l\'olio.</string>
+
+    <string name="back">Fa</string>
+</resources>

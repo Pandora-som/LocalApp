@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalApp</string>
+    <string name="title">요리 도우미</string>
+    <string name="breakfast">아침 식사</string>
+    <string name="lunch">점심</string>
+    <string name="dinner">저녁 식사</string>
+    <string name="ru_lan">러시아어</string>
+    <string name="it_lan">이탈리아어</string>
+    <string name="kor_lan">한국어</string>
+
+    <string name="draniki">드라니키</string>
+    <string name="recept_d">1) 감자를 갈아주세요. 2) 계란,양파,소금을 넣습니다. 3) 그것을 섞는다. 4) 프라이팬을 가열하고 기름에 부어. 5) 각면에 3–5 분 동안 튀김.</string>
+
+    <string name="fetuchini">닭고기와 버섯을 곁들인 페투치니</string>
+    <string name="recept_fe">1)양파와 버섯을 볶습니다. 2)크림을 붓고 끓입니다. 3)알 덴테가 될 때까지 페투치니를 끓입니다. 4)소스에 파스타를 추가합니다. 5)그것을 섞는다.</string>
+
+    <string name="pelmeni">만두</string>
+    <string name="recept_pel">1)밀가루,소금,물 반죽을 반죽하십시오. 좀 쉬세요 2)쇠고기,돼지 고기,양파 등 고기를 비틀십시오. 3)만두를 만드십시오. 4)끓는 물 끓인다. 5)기름을 첨가하십시오.</string>
+
+    <string name="back">뒤로</string>
+</resources>

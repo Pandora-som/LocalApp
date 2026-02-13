@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">LocalApp</string>
+    <string name="title">Кулинарный помощник</string>
+    <string name="breakfast">Завтрак</string>
+    <string name="lunch">Обед</string>
+    <string name="dinner">Ужин</string>
+    <string name="ru_lan">Русский</string>
+    <string name="it_lan">Итальянский</string>
+    <string name="kor_lan">Корейский</string>
+
+    <string name="draniki">Драники</string>
+    <string name="recept_d">1) Натереть картофель. 2) Добавить яйцо, лук, соль. 3) Перемешать. 4) Разогреть сковороду, влить масло. 5) Жарить по 3-5 минут с каждой стороны.</string>
+
+    <string name="fetuchini">Фетучини с курицей и грибами</string>
+    <string name="recept_fe">1) Поджарить лук, грибы. 2) Влить сливки, протушить. 3) Отварить фетучини до состояния аль-денте. 4) Добавить пасту к соусу. 5) Перемешать.</string>
+
+    <string name="pelmeni">Пельмени</string>
+    <string name="recept_pel">1) Замесить тесто - мука, соль, вода. Дать отдохнуть. 2) Перекрутить мясо - говядина, свинина, лук. 3) Слепить пельмени. 4) Отварить в кипящей воде. 5) Добавить масло.</string>
+
+    <string name="back">Назад</string>
+</resources>
