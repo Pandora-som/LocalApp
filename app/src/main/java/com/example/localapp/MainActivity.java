@@ -7,6 +7,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.fragment.app.Fragment;
+
 import android.content.Context;
 import android.content.res.Resources;
 import android.os.Bundle;
@@ -18,7 +20,7 @@ import android.widget.TextView;
 public class MainActivity extends AppCompatActivity {
 
     TextView messageView;
-    Button btnRu, btnIt, btnKor, btnBreakfast, btnLunch, btnDinner;
+    Button btnRu, btnIt, btnKor;
     Context context;
     Resources resources;
     @Override
@@ -32,35 +34,16 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        btnBreakfast = findViewById(R.id.btn_breakfast);
-        btnLunch = findViewById(R.id.btn_lunch);
-        btnDinner = findViewById(R.id.btn_dinner);
 
         btnRu = findViewById(R.id.btn_ru);
         btnIt = findViewById(R.id.btn_it);
         btnKor = findViewById(R.id.btn_kor);
 
-        btnBreakfast.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, BreakfastActivity.class);
-                startActivity(intent);
-            }
-        });
-        btnLunch.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, LunchActivity.class);
-                startActivity(intent);
-            }
-        });
-        btnDinner.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(MainActivity.this, DinnerActivity.class);
-                startActivity(intent);
-            }
-        });
+        Fragment homeFragment = new HomeFragment();
+        if(savedInstanceState == null) {
+            setCurrentFragment(homeFragment);
+        }
+
         btnRu.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -83,6 +66,12 @@ public class MainActivity extends AppCompatActivity {
                 recreate();
             }
         });
+    }
+    private void setCurrentFragment(Fragment fragment) {
+        getSupportFragmentManager().beginTransaction()
+                .setReorderingAllowed(true)
+                .add(R.id.flFragment, fragment, null)
+                .commit();
     }
     private void changeLanguage(String lang) {
         LocaleHelper.setLocale(this, lang);

@@ -1,115 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical">
 
-    <LinearLayout
-        android:id="@+id/linearnew"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
+    <FrameLayout
+        android:id="@+id/flFragment"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/language_rec"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
 
-        <RelativeLayout
-            android:layout_width="match_parent"
-            android:layout_height="30dp"
-            android:paddingStart="15dp"
-            android:paddingEnd="15dp"
-            android:layout_marginTop="20dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:layout_marginTop="5dp"
-                android:text="@string/title"
-                android:textAllCaps="false"
-                android:textColor="@color/black"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/allNews"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_alignParentEnd="true"
-                android:layout_centerVertical="true"
-                android:background="@drawable/food_svgrepo_com"
-                tools:ignore="RelativeOverlap" />
-        </RelativeLayout>
-    <LinearLayout
+    <ScrollView
+        android:id="@+id/language_rec"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center"
-        android:paddingTop="20dp">
-        <Button
-            android:id="@+id/btn_breakfast"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/breakfast"
-            android:textSize="14sp"
-            android:layout_marginHorizontal="10dp">
-        </Button>
-        <Button
-            android:id="@+id/btn_lunch"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/lunch"
-            android:textSize="14sp"
-            android:layout_marginHorizontal="10dp">
-        </Button>
-        <Button
-            android:id="@+id/btn_dinner"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/dinner"
-            android:textSize="14sp"
-            android:layout_marginHorizontal="10dp">
-        </Button>
-    </LinearLayout>
-        <ScrollView
-            android:id="@+id/language_rec"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent">
+        app:layout_constraintBottom_toBottomOf="parent">
+
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:paddingStart="15dp"
-            android:paddingBottom="15dp"
-            android:orientation="vertical"
-            android:layout_gravity="bottom">
+            android:layout_gravity="bottom"
+            android:paddingStart="10dp"
+            android:paddingBottom="10dp">
 
             <Button
                 android:id="@+id/btn_ru"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="#DECFFB"
-                android:textSize="12sp"
                 android:text="@string/ru_lan"
-                android:textColor="@color/black">
-            </Button>
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
             <Button
                 android:id="@+id/btn_it"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="#DECFFB"
-                android:textSize="12sp"
                 android:text="@string/it_lan"
-                android:textColor="@color/black">
-            </Button>
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:layout_marginHorizontal="7dp"/>
+
             <Button
                 android:id="@+id/btn_kor"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:backgroundTint="#DECFFB"
-                android:textSize="12sp"
                 android:text="@string/kor_lan"
-                android:textColor="@color/black">
-            </Button>
+                android:textColor="@color/black"
+                android:textSize="12sp" />
         </LinearLayout>
-        </ScrollView>
-    </LinearLayout>
-
-</FrameLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
