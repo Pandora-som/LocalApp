@@ -2,12 +2,16 @@ package com.example.localapp;
 
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.media.MediaPlayer;
 import android.os.Bundle;
+
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentManager;
 
 import android.content.Context;
 import android.content.res.Resources;
@@ -16,10 +20,11 @@ import android.preference.PreferenceManager;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
+import android.widget.Toast;
 
 public class MainActivity extends AppCompatActivity {
 
-    TextView messageView;
+    MediaPlayer mediaP;
     Button btnRu, btnIt, btnKor;
     Context context;
     Resources resources;
@@ -38,6 +43,23 @@ public class MainActivity extends AppCompatActivity {
         btnRu = findViewById(R.id.btn_ru);
         btnIt = findViewById(R.id.btn_it);
         btnKor = findViewById(R.id.btn_kor);
+
+        getSupportFragmentManager().registerFragmentLifecycleCallbacks(new FragmentManager.FragmentLifecycleCallbacks() {
+            @Override
+            public void onFragmentResumed(@NonNull FragmentManager fm, @NonNull Fragment f) {
+                super.onFragmentResumed(fm, f);
+                if (f instanceof HomeFragment && savedInstanceState == null) {
+                    return;
+                }
+
+                playTransitionSound();
+            }
+        }, true);
+
+        if (savedInstanceState == null) {
+            mediaP = MediaPlayer.create(this, R.raw.main_theme);
+            mediaP.start();
+        }
 
         Fragment homeFragment = new HomeFragment();
         if(savedInstanceState == null) {
@@ -66,6 +88,22 @@ public class MainActivity extends AppCompatActivity {
                 recreate();
             }
         });
+    }
+    private void playTransitionSound() {
+        MediaPlayer transitionPlayer = MediaPlayer.create(this, R.raw.swipe_or_scroll);
+        transitionPlayer.setOnCompletionListener(MediaPlayer::release);
+        transitionPlayer.start();
+    }
+
+    private void stopPlay(){
+        mediaP.stop();
+        try {
+            mediaP.prepare();
+            mediaP.seekTo(0);
+        }
+        catch (Throwable t) {
+            Toast.makeText(this, t.getMessage(), Toast.LENGTH_SHORT).show();
+        }
     }
     private void setCurrentFragment(Fragment fragment) {
         getSupportFragmentManager().beginTransaction()
