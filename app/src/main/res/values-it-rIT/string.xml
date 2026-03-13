@@ -20,4 +20,6 @@
 
     <string name="back">Fa</string>
     <string name="title_timer">Tempo di ebollizione dell\'acqua:</string>
+    <string name="timer_boiler">Tempo di cottura degli gnocchi:</string>
+    <string name="timer_frying">Tempo di frittura da un lato:</string>
 </resources>

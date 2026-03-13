@@ -20,4 +20,6 @@
 
     <string name="back">뒤로</string>
     <string name="title_timer">물 끓는 시간:</string>
+    <string name="timer_boiler">만두 요리 시간:</string>
+    <string name="timer_frying">1 개의 측에 튀기는 시간:</string>
 </resources>

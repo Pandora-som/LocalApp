@@ -46,10 +46,10 @@
                 android:textSize="22sp" />
 
             <TextView
-                android:id="@+id/fry_timer"
+                android:id="@+id/timer_boiling"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="05:00"
+                android:text="07:00"
                 android:textSize="19sp"
                 android:textStyle="bold"
                 android:layout_marginTop="3dp"/>
@@ -60,20 +60,81 @@
                 android:layout_marginTop="5dp">
 
                 <ImageButton
-                    android:id="@+id/start_timer"
+                    android:id="@+id/start_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:backgroundTint="@android:color/transparent"
                     android:src="@drawable/play_icon" />
 
                 <ImageButton
-                    android:id="@+id/pause_timer"
+                    android:id="@+id/pause_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:backgroundTint="@android:color/transparent"
                     android:src="@drawable/pause_icon" />
                 <ImageButton
-                    android:id="@+id/reset_timer"
+                    android:id="@+id/reverse_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@android:color/transparent"
+                    android:src="@drawable/reverse" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/timer_boil"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/timer_boiler"
+                android:textSize="22sp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/timer_buble"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="04:30"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="3dp"/>
+            <EditText
+                android:id="@+id/timer_bubleinput"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="40dp"
+                android:autofillHints=""
+                android:hint="00:00"
+                android:inputType="time"
+                android:textSize="19sp" />
+        </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="40dp">
+
+                <ImageButton
+                    android:id="@+id/start_b_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@android:color/transparent"
+                    android:src="@drawable/play_icon" />
+
+                <ImageButton
+                    android:id="@+id/pause_b_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@android:color/transparent"
+                    android:src="@drawable/pause_icon" />
+
+                <ImageButton
+                    android:id="@+id/reverse_b_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:backgroundTint="@android:color/transparent"
